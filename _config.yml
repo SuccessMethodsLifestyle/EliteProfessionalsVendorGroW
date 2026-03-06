@@ -1,0 +1,25 @@
+title: EliteProfessionalsVendorGroW
+description: A platform connecting elite professionals with vendor growth opportunities.
+baseurl: ""
+url: ""
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Author
+author:
+  name: EliteProfessionalsVendorGroW
+
+# Navigation
+header_pages:
+  - about.md
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
